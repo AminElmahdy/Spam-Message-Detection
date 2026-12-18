@@ -1,7 +1,6 @@
 """Simple Tkinter GUI for the trained Spam/Ham classifier."""
 from pathlib import Path
-import tkinter as tk
-from tkinter import messagebox
+import streamlit as st
 import joblib
 
 ROOT = Path(__file__).resolve().parent
