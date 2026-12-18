@@ -87,10 +87,10 @@ def main():
         )
         return
     model = joblib.load(MODEL_PATH)
-    window = tk.Tk()
+    
     SpamDetectorApp(window, model)
     window.mainloop()
 
 
 if __name__ == "__main__":
-    main()
+   
